@@ -1,0 +1,27 @@
+modLoader="javafml"
+loaderVersion="[55,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="infinitygojo"
+version="1.0.0"
+displayName="Infinity Gojo"
+logoFile="logo.png"
+authors="Fox"
+description='''
+Adds a Gojo-like Infinity bubble around the player (1.5 blocks). Unlock it by using an Activated Nether Star.
+'''
+
+[[dependencies.infinitygojo]]
+modId="forge"
+mandatory=true
+versionRange="[55,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.infinitygojo]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.21.5,1.21.6)"
+ordering="NONE"
+side="BOTH"
